@@ -11,6 +11,11 @@ app.use(
     credentials: true,
   }),
 );
+app.use(
+  cors({
+    origin: "https://ai-interview.vercel.app",
+  }),
+);
 app.use(cookieParser());
 app.use(express.json());
 app.use("/api/auth", authroutes);
